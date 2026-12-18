@@ -1,74 +1,194 @@
 <div align="center">
 
-<img src="assets/network-security-banner.svg" alt="Jhonatan Dias — Infraestrutura de redes e cibersegurança" width="100%" />
+<img src="assets/ops-lab.svg" width="100%" alt="Jhonatan Dias | Ops Lab: incidentes simulados NOC-01, NOC-02 e SOC-01." />
 
-<br/>
+[![Abrir laboratório interativo](https://img.shields.io/badge/ABRIR_LABORATÓRIO-1B6E58?style=for-the-badge&logo=gnubash&logoColor=white)](https://htmlpreview.github.io/?https://github.com/JhonatanDiass/JhonatanDiass/blob/main/docs/index.html)
+[![Ver código](https://img.shields.io/badge/CÓDIGO_FONTE-233C54?style=for-the-badge&logo=github&logoColor=white)](docs/index.html)
 
-[![Redes](https://img.shields.io/badge/NETWORKING-1D3547?style=for-the-badge)](#redes)
-[![Segurança](https://img.shields.io/badge/CYBERSECURITY-16413D?style=for-the-badge)](#seguranca)
-[![Automação](https://img.shields.io/badge/AUTOMATION-233C54?style=for-the-badge)](#automacao)
-[![Observabilidade](https://img.shields.io/badge/OBSERVABILITY-174A49?style=for-the-badge)](#observabilidade)
+Simulador de incidentes • Terminal funcional • Diagnóstico com feedback
+
+<sub>O botão abre uma prévia HTML de terceiros. Todo o laboratório usa dados fictícios e funciona localmente, sem credenciais ou comandos de sistema.</sub>
 
 </div>
 
-## `❯ whoami`
+## `$ whoami`
 
-Sou **Jhonatan do Nascimento Dias**, analista de sistemas com atuação em infraestrutura e segurança de TI e estudante de Sistemas de Informação na UNESC.
+Sou **Jhonatan do Nascimento Dias**, analista de sistemas com atuação em infraestrutura e segurança de TI e estudante de Sistemas de Informação na UNESC. Tenho interesse em integrar operações de redes, segurança defensiva e automação.
 
-Meu foco é manter ambientes conectados, investigar incidentes, organizar acessos e automatizar tarefas operacionais. Tenho interesse especial na integração entre **NOC, SOC e automação de infraestrutura**.
+Minha rotina envolve diagnosticar conectividade, investigar falhas de VPN e DNS, administrar identidades e acompanhar alertas em ambientes distribuídos.
 
-## `❯ ls ~/skills`
+## `$ select-case`
 
-<a id="redes"></a>
-### 🌐 Redes e infraestrutura
-
-![pfSense](https://img.shields.io/badge/pfSense-184654?style=flat-square&logo=pfsense&logoColor=white)
-![UniFi](https://img.shields.io/badge/UniFi-184654?style=flat-square&logo=ubiquiti&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-23364B?style=flat-square)
-![VLAN](https://img.shields.io/badge/VLAN-23364B?style=flat-square)
-![VPN](https://img.shields.io/badge/VPN-23364B?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-23364B?style=flat-square)
-
-Diagnóstico de conectividade, roteamento, segmentação de rede, regras de firewall e acesso remoto.
-
-<a id="seguranca"></a>
-### 🛡️ Segurança e identidade
-
-![Active Directory](https://img.shields.io/badge/Active_Directory-1D4942?style=flat-square)
-![GPO](https://img.shields.io/badge/Group_Policy-1D4942?style=flat-square)
-![Windows Server](https://img.shields.io/badge/Windows_Server-23364B?style=flat-square)
-![Access Control](https://img.shields.io/badge/Access_Control-23364B?style=flat-square)
-
-Administração de identidades, revisão de políticas de grupo, organização de permissões e controle de acesso.
-
-<a id="automacao"></a>
-### ⚙️ Automação e sistemas
-
-![PowerShell](https://img.shields.io/badge/PowerShell-184654?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-184654?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-23364B?style=flat-square&logo=docker&logoColor=white)
-
-Automação de tarefas administrativas e inventário, organização de ambientes Windows e apoio à operação de serviços.
-
-<a id="observabilidade"></a>
-### 📡 Monitoramento e operações
-
-![Zabbix](https://img.shields.io/badge/Zabbix-184654?style=flat-square)
-![Grafana](https://img.shields.io/badge/Grafana-184654?style=flat-square&logo=grafana&logoColor=white)
-![GLPI](https://img.shields.io/badge/GLPI-23364B?style=flat-square)
-
-Análise de alertas, identificação de falhas de links, acompanhamento da disponibilidade e triagem de incidentes.
-
-## `❯ cat ~/projects/geonoc`
-
-<img src="assets/geonoc-architecture.svg" width="100%" alt="Arquitetura conceitual do GeoNOC: coleta no Zabbix, correlação por região e operadora, visualização no Grafana e triagem no GLPI." />
-
-**GeoNOC** é minha proposta de TCC em observabilidade geográfica. Quero investigar como combinar alertas, região, operadora e histórico de ocorrências pode ajudar a identificar falhas compartilhadas e priorizar o atendimento de múltiplas unidades.
+**Experimente investigar um incidente aqui mesmo no GitHub.** Abra um caso, consulte as evidências e formule sua hipótese antes de revelar a análise.
 
 <details>
-<summary><b>Ver um exemplo de triagem em PowerShell com dados fictícios</b></summary>
+<summary><b>🌐 NOC-01 · Queda de WAN</b> — Uma unidade perdeu acesso externo</summary>
 
-Neste cenário, cada linha representa o estado atual de um link. O script destaca grupos com pelo menos duas unidades distintas sem conexão.
+A rede local continua ativa, mas o monitoramento está sinalizando indisponibilidade do link primário.
+
+<details>
+<summary><code>ping gateway</code> — Testar conectividade local</summary>
+
+```text
+4/4 respostas | perda 0%
+Gateway LAN acessível.
+```
+
+</details>
+<details>
+<summary><code>traceroute</code> — Investigar o caminho externo</summary>
+
+```text
+1  192.0.2.1  1 ms
+2  * * *
+```
+
+</details>
+<details>
+<summary><code>show interfaces</code> — Verificar interfaces</summary>
+
+```text
+LAN          UP
+WAN_PRIMARY  DOWN
+WAN_BACKUP   UP
+```
+
+</details>
+<details>
+<summary><b>Revelar análise</b></summary>
+
+**Hipótese mais provável:** indisponibilidade do enlace WAN primário. A LAN está acessível e a interface externa está DOWN.
+
+Próximos passos: verificar o meio físico e a operadora, validar a rota de contingência e acompanhar a recuperação. A causa exata do enlace depende de investigação adicional.
+
+</details>
+
+</details>
+
+<details>
+<summary><b>🔎 NOC-02 · DNS sem resposta</b> — Aplicações não abrem por nome</summary>
+
+O link está disponível. Os usuários conseguem alcançar destinos por IP, mas não por hostname.
+
+<details>
+<summary><code>ping IP</code> — Testar conectividade</summary>
+
+```text
+4/4 respostas | perda 0%
+```
+
+</details>
+<details>
+<summary><code>nslookup</code> — Consultar o resolver</summary>
+
+```text
+app.example.test
+DNS request timed out
+```
+
+</details>
+<details>
+<summary><code>show logs</code> — Verificar serviço</summary>
+
+```text
+[resolver] service stopped
+[monitor] DNS query timeout
+```
+
+</details>
+<details>
+<summary><b>Revelar análise</b></summary>
+
+**Hipótese mais provável:** serviço de resolução DNS indisponível. Investigar os logs do resolver, identificar a dependência afetada, restaurar o serviço de forma controlada e validar a resolução.
+
+</details>
+</details>
+
+<details>
+<summary><b>🛡️ SOC-01 · Autenticação anômala</b> — Alertas de falhas de logon</summary>
+
+O SIEM registrou falhas repetidas de autenticação. A triagem precisa determinar o padrão e se existe evidência de acesso bem-sucedido.
+
+<details>
+<summary><code>get-event 4625</code> — Consultar falhas</summary>
+
+```text
+18 falhas em 5 minutos
+3 contas de laboratório
+Origem simulada: 198.51.100.25
+```
+
+</details>
+<details>
+<summary><code>correlate events</code> — Identificar padrão</summary>
+
+```text
+Mesma origem → múltiplas contas
+Janela temporal → 5 minutos
+```
+
+</details>
+<details>
+<summary><code>get-event 4624</code> — Procurar logons bem-sucedidos</summary>
+
+```text
+Eventos correlacionados: 0
+```
+
+</details>
+<details>
+<summary><b>Revelar análise</b></summary>
+
+**Hipótese:** atividade suspeita compatível com password spraying. Não há confirmação de comprometimento. Correlacionar outros sinais, preservar evidências e avaliar contenção pelo procedimento autorizado.
+
+</details>
+</details>
+
+> Cenários demonstrativos. Nenhum endereço, usuário ou evento pertence à infraestrutura de produção.
+
+## `$ cat ~/experience`
+
+<details open>
+<summary><b>Redes e firewall</b></summary>
+
+![pfSense](https://img.shields.io/badge/pfSense-1D4957?style=flat-square&logo=pfsense&logoColor=white) ![UniFi](https://img.shields.io/badge/UniFi-1D4957?style=flat-square&logo=ubiquiti&logoColor=white) ![VPN](https://img.shields.io/badge/VPN-243B50?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-243B50?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-243B50?style=flat-square)
+
+Diagnóstico de conectividade, rotas, segmentação, regras de acesso e VPN.
+
+</details>
+<details>
+<summary><b>Segurança e identidade</b></summary>
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-154C45?style=flat-square) ![GPO](https://img.shields.io/badge/Group_Policy-154C45?style=flat-square) ![Windows Server](https://img.shields.io/badge/Windows_Server-243B50?style=flat-square)
+
+Administração de usuários e computadores, revisão de políticas de grupo e organização de permissões.
+
+</details>
+<details>
+<summary><b>Automação e operações</b></summary>
+
+![PowerShell](https://img.shields.io/badge/PowerShell-1D4957?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-1D4957?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-243B50?style=flat-square&logo=docker&logoColor=white)
+
+Automação de tarefas administrativas, inventário e apoio à operação de serviços.
+
+</details>
+<details>
+<summary><b>Observabilidade e atendimento</b></summary>
+
+![Zabbix](https://img.shields.io/badge/Zabbix-154C45?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-154C45?style=flat-square&logo=grafana&logoColor=white) ![GLPI](https://img.shields.io/badge/GLPI-243B50?style=flat-square)
+
+Monitoramento de disponibilidade, análise de alertas, correlação de falhas e triagem de chamados.
+
+</details>
+
+## `$ ls ~/projects`
+
+<img src="assets/geonoc-architecture.svg" width="100%" alt="GeoNOC: Zabbix, correlação de ocorrências, Grafana e GLPI." />
+
+**GeoNOC | Proposta de TCC** — Investigar como correlacionar região, operadora e histórico de alertas para acelerar a identificação de falhas compartilhadas.
+
+<details>
+<summary><b>Ver exemplo de correlação em PowerShell</b></summary>
 
 ```powershell
 $links = @'
@@ -92,26 +212,19 @@ $links | Where-Object Estado -eq 'OFF' |
     }
 ```
 
-**Resultado esperado** — lojas 01 e 02, região Norte, operadora A. O próximo passo seria comparar os horários de queda e verificar o estado dos links de contingência antes de atribuir a falha à operadora.
+Retorno esperado: duas unidades distintas da região Norte com a mesma operadora. Esse agrupamento ajuda a priorizar a investigação sem atribuir automaticamente a causa.
 
 </details>
 
-## `❯ tail -f ~/learning.log`
+## `$ tail -f ~/learning.log`
 
-| Trilha de estudos | Objetivo |
-| --- | --- |
-| **SOC & SIEM** | Montar laboratório com Wazuh e investigar eventos de autenticação do Windows. |
-| **Threat Detection** | Praticar análise de logs, triagem de alertas e resposta a incidentes. |
-| **NetOps** | Aprofundar automação, configuração reproduzível e observabilidade de redes. |
-
-## `❯ git status`
+- **SOC / SIEM** — aprofundando análise de logs e triagem de alertas; laboratório Wazuh planejado.
+- **NetOps** — aprofundando automação, configuração reproduzível e observabilidade.
+- **Resposta a incidentes** — praticando identificação, preservação de evidências e contenção.
 
 <div align="center">
 
-[![Repositórios públicos](https://img.shields.io/badge/Ver_repositórios-1D3547?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JhonatanDiass?tab=repositories)
-[![Seguidores](https://img.shields.io/github/followers/JhonatanDiass?label=Seguidores&style=for-the-badge&color=216557&labelColor=101C2B)](https://github.com/JhonatanDiass?tab=followers)
-[![Estrelas](https://img.shields.io/github/stars/JhonatanDiass?label=Estrelas&style=for-the-badge&color=245A76&labelColor=101C2B)](https://github.com/JhonatanDiass?tab=repositories)
-
-**Networks · Security · Automation**
+[![Repositórios](https://img.shields.io/badge/GITHUB-Repositórios-233C54?style=flat-square&logo=github)](https://github.com/JhonatanDiass?tab=repositories)
+[![Estrelas](https://img.shields.io/github/stars/JhonatanDiass?label=Estrelas&style=flat-square&color=246959&labelColor=122333)](https://github.com/JhonatanDiass?tab=repositories)
 
 </div>
