@@ -1,28 +1,69 @@
 <div align="center">
 
-# Jhonatan do Nascimento Dias
+<img src="assets/network-security-banner.svg" alt="Jhonatan Dias — Infraestrutura de redes e cibersegurança" width="100%" />
 
-**Infraestrutura de TI · Redes · Segurança da Informação**
+<br/>
 
-![PowerShell](https://img.shields.io/badge/PowerShell-172438?style=flat-square) ![Active Directory](https://img.shields.io/badge/Active_Directory-164563?style=flat-square) ![pfSense](https://img.shields.io/badge/pfSense-11566B?style=flat-square) ![Zabbix](https://img.shields.io/badge/Zabbix-10645E?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-087568?style=flat-square)
+[![Redes](https://img.shields.io/badge/NETWORKING-1D3547?style=for-the-badge)](#redes)
+[![Segurança](https://img.shields.io/badge/CYBERSECURITY-16413D?style=for-the-badge)](#seguranca)
+[![Automação](https://img.shields.io/badge/AUTOMATION-233C54?style=for-the-badge)](#automacao)
+[![Observabilidade](https://img.shields.io/badge/OBSERVABILITY-174A49?style=for-the-badge)](#observabilidade)
 
 </div>
 
-Atuo com infraestrutura e segurança de TI e curso Sistemas de Informação na UNESC. No dia a dia, acompanho a conectividade de lojas, investigo falhas de rede e automatizo tarefas de administração do Windows com PowerShell.
+## `❯ whoami`
 
-## Como trabalho
+Sou **Jhonatan do Nascimento Dias**, analista de sistemas com atuação em infraestrutura e segurança de TI e estudante de Sistemas de Informação na UNESC.
 
-| Área | Na prática |
-| --- | --- |
-| Identidade e acesso | Organizo usuários e computadores no Active Directory e reviso o escopo de políticas de grupo (GPOs). |
-| Redes | Investigo falhas de DNS, rotas de VPN e regras de acesso no pfSense. |
-| Monitoramento | Uso Zabbix e Grafana para identificar as unidades afetadas por uma queda e acompanhar a recuperação dos links. |
+Meu foco é manter ambientes conectados, investigar incidentes, organizar acessos e automatizar tarefas operacionais. Tenho interesse especial na integração entre **NOC, SOC e automação de infraestrutura**.
 
-## GeoNOC · Proposta de TCC
+## `❯ ls ~/skills`
 
-Quando várias lojas perdem conexão ao mesmo tempo, quais delas podem ter uma causa em comum?
+<a id="redes"></a>
+### 🌐 Redes e infraestrutura
 
-Minha proposta é reunir alertas do Zabbix, um mapa no Grafana e chamados do GLPI. Quero testar se agrupar ocorrências por região e operadora ajuda a identificar falhas compartilhadas e priorizar o atendimento.
+![pfSense](https://img.shields.io/badge/pfSense-184654?style=flat-square&logo=pfsense&logoColor=white)
+![UniFi](https://img.shields.io/badge/UniFi-184654?style=flat-square&logo=ubiquiti&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-23364B?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-23364B?style=flat-square)
+![VPN](https://img.shields.io/badge/VPN-23364B?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-23364B?style=flat-square)
+
+Diagnóstico de conectividade, roteamento, segmentação de rede, regras de firewall e acesso remoto.
+
+<a id="seguranca"></a>
+### 🛡️ Segurança e identidade
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-1D4942?style=flat-square)
+![GPO](https://img.shields.io/badge/Group_Policy-1D4942?style=flat-square)
+![Windows Server](https://img.shields.io/badge/Windows_Server-23364B?style=flat-square)
+![Access Control](https://img.shields.io/badge/Access_Control-23364B?style=flat-square)
+
+Administração de identidades, revisão de políticas de grupo, organização de permissões e controle de acesso.
+
+<a id="automacao"></a>
+### ⚙️ Automação e sistemas
+
+![PowerShell](https://img.shields.io/badge/PowerShell-184654?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-184654?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-23364B?style=flat-square&logo=docker&logoColor=white)
+
+Automação de tarefas administrativas e inventário, organização de ambientes Windows e apoio à operação de serviços.
+
+<a id="observabilidade"></a>
+### 📡 Monitoramento e operações
+
+![Zabbix](https://img.shields.io/badge/Zabbix-184654?style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-184654?style=flat-square&logo=grafana&logoColor=white)
+![GLPI](https://img.shields.io/badge/GLPI-23364B?style=flat-square)
+
+Análise de alertas, identificação de falhas de links, acompanhamento da disponibilidade e triagem de incidentes.
+
+## `❯ cat ~/projects/geonoc`
+
+<img src="assets/geonoc-architecture.svg" width="100%" alt="Arquitetura conceitual do GeoNOC: coleta no Zabbix, correlação por região e operadora, visualização no Grafana e triagem no GLPI." />
+
+**GeoNOC** é minha proposta de TCC em observabilidade geográfica. Quero investigar como combinar alertas, região, operadora e histórico de ocorrências pode ajudar a identificar falhas compartilhadas e priorizar o atendimento de múltiplas unidades.
 
 <details>
 <summary><b>Ver um exemplo de triagem em PowerShell com dados fictícios</b></summary>
@@ -55,8 +96,22 @@ $links | Where-Object Estado -eq 'OFF' |
 
 </details>
 
-## Estudos em segurança defensiva
+## `❯ tail -f ~/learning.log`
 
-Estou aprofundando meus estudos em análise de logs, triagem de alertas e resposta a incidentes. Meu próximo objetivo é montar um laboratório com Wazuh para investigar eventos de autenticação do Windows.
+| Trilha de estudos | Objetivo |
+| --- | --- |
+| **SOC & SIEM** | Montar laboratório com Wazuh e investigar eventos de autenticação do Windows. |
+| **Threat Detection** | Praticar análise de logs, triagem de alertas e resposta a incidentes. |
+| **NetOps** | Aprofundar automação, configuração reproduzível e observabilidade de redes. |
 
-[![Seguidores no GitHub](https://img.shields.io/github/followers/JhonatanDiass?label=Seguidores&style=flat-square&color=087568&labelColor=172438)](https://github.com/JhonatanDiass?tab=followers) [![Estrelas no GitHub](https://img.shields.io/github/stars/JhonatanDiass?label=Estrelas&style=flat-square&color=164563&labelColor=172438)](https://github.com/JhonatanDiass?tab=repositories)
+## `❯ git status`
+
+<div align="center">
+
+[![Repositórios públicos](https://img.shields.io/badge/Ver_repositórios-1D3547?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JhonatanDiass?tab=repositories)
+[![Seguidores](https://img.shields.io/github/followers/JhonatanDiass?label=Seguidores&style=for-the-badge&color=216557&labelColor=101C2B)](https://github.com/JhonatanDiass?tab=followers)
+[![Estrelas](https://img.shields.io/github/stars/JhonatanDiass?label=Estrelas&style=for-the-badge&color=245A76&labelColor=101C2B)](https://github.com/JhonatanDiass?tab=repositories)
+
+**Networks · Security · Automation**
+
+</div>
