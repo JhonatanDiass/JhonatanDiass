@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">Jhonatan Dias | Network and Security</title>
+<desc id="desc">Terminal escuro com identidade profissional e topologia ilustrativa de rede protegida.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2b"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#3cf2bc"/><stop offset="1" stop-color="#50b7ff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#1cacb1" stop-opacity=".20"/><stop offset="1" stop-color="#101827" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#728fae" stroke-opacity=".085" fill="none"/></pattern>
+  <style>.cursor{animation:blink 1.25s steps(1,end) infinite}.packet{animation:pulse 2.8s ease-in-out infinite}@keyframes blink{50%{opacity:0}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.cursor,.packet{animation:none}}</style>
+</defs>
+<rect x=".5" y=".5" width="899" height="299" rx="16" fill="url(#bg)" stroke="#314052"/>
+<rect x="1" y="36" width="898" height="248" fill="url(#grid)"/>
+<ellipse cx="735" cy="150" rx="160" ry="150" fill="url(#glow)"/>
+<path d="M17 1H883Q899 1 899 17V36H1V17Q1 1 17 1Z" fill="#162232"/>
+<circle cx="21" cy="19" r="4.4" fill="#f47d85"/><circle cx="36" cy="19" r="4.4" fill="#f0c66c"/><circle cx="51" cy="19" r="4.4" fill="#43e0a3"/>
+<text x="71" y="23" fill="#9dacc2" font-family="Consolas,Menlo,monospace" font-size="12">jhonatan@portfolio:~</text>
+<text x="877" y="23" fill="#8aa3b8" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="11">NETWORK / SECURITY</text>
+<g font-family="Consolas,Menlo,monospace">
+  <text x="28" y="68" font-size="13" fill="#42e5b3">❯ <tspan fill="#b4c4d9">whoami</tspan></text>
+  <text x="28" y="110" font-size="34" font-weight="bold" letter-spacing="1.1" fill="#f1f6fc">JHONATAN DIAS</text>
+  <text x="29" y="138" font-size="14.5" fill="#5ce8be" font-weight="bold">NETWORK INFRASTRUCTURE / CYBERSECURITY</text>
+  <text x="29" y="162" font-size="13" fill="#b1bfd2">Infraestrutura de TI · Sistemas de Informação</text>
+  <path d="M29 180H568" stroke="#344254"/>
+  <text x="29" y="205" font-size="13" fill="#4adeb2">❯ <tspan fill="#c1cde0">cat ~/focus</tspan></text>
+  <text x="29" y="230" font-size="13" fill="#e2e8f0">01  <tspan fill="#9fb4cc">Redes e conectividade</tspan></text>
+  <text x="29" y="251" font-size="13" fill="#e2e8f0">02  <tspan fill="#9fb4cc">Segurança defensiva</tspan></text>
+  <text x="29" y="272" font-size="13" fill="#e2e8f0">03  <tspan fill="#9fb4cc">Automação e observabilidade</tspan><tspan class="cursor" fill="#3cf2bc"> ▋</tspan></text>
+</g>
+<path d="M585 52V280" stroke="#344254" stroke-dasharray="3 5"/>
+<g stroke="#37566d" fill="none" stroke-width="1.5">
+  <circle cx="742" cy="155" r="97" stroke-dasharray="2 6"/><circle cx="742" cy="155" r="68"/>
+  <path d="M662 82L742 155L824 82M642 155H842M662 232L742 155L824 232M742 58V252"/>
+</g>
+<g stroke="#42e5b3" stroke-width="1.4" fill="#0e1d2b">
+  <rect x="642" y="63" width="40" height="38" rx="7"/><rect x="804" y="63" width="40" height="38" rx="7"/>
+  <rect x="623" y="137" width="39" height="36" rx="7"/><rect x="823" y="137" width="39" height="36" rx="7"/>
+  <rect x="642" y="213" width="40" height="38" rx="7"/><rect x="804" y="213" width="40" height="38" rx="7"/>
+</g>
+<g fill="none" stroke="#62f5c6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M651 74H673V87H651ZM657 92H667M662 87V92M813 74H835V87H813ZM819 92H829M824 87V92"/>
+  <path d="M631 146H654V154H631ZM631 157H654V165H631ZM635 150H637M635 161H637"/>
+  <circle cx="842" cy="155" r="12"/><path d="M831 155H853M842 143Q832 155 842 167M842 143Q852 155 842 167"/>
+  <path d="M651 224H673V239H651ZM657 230H660M664 230H667M657 234H667"/>
+  <path d="M813 239V225H835V239M817 235L822 230L826 234L831 227"/>
+</g>
+<g class="packet" fill="#5ce8be"><circle cx="702" cy="117" r="3"/><circle cx="785" cy="116" r="3"/><circle cx="687" cy="155" r="3"/><circle cx="797" cy="155" r="3"/><circle cx="701" cy="194" r="3"/><circle cx="785" cy="194" r="3"/></g>
+<circle cx="742" cy="155" r="42" fill="#102d39" stroke="#4be8bc" stroke-width="1.8"/>
+<path d="M742 123L769 133V155C769 174 755 185 742 190C729 185 715 174 715 155V133Z" fill="#183f43" stroke="url(#accent)" stroke-width="2"/>
+<path d="M730 155L738 163L755 145" fill="none" stroke="#65f8c5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Consolas,Menlo,monospace" font-size="10" fill="#9ab5c7" text-anchor="middle"><text x="742" y="54">TOPOLOGIA ILUSTRATIVA</text><text x="742" y="278">DEFENSE · CONNECTIVITY</text></g>
+<rect x="1" y="296" width="898" height="3" fill="url(#accent)" rx="1.5"/>
+</svg>
